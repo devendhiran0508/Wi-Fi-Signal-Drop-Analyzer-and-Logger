@@ -1,0 +1,13 @@
+# Virtual environments
+venv/
+.venv/
+
+# Logs and runtime files
+*.log
+*.csv
+
+# Byte-compiled / cache
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
